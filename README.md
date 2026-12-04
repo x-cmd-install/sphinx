@@ -14,14 +14,14 @@ x install sphinx
 
 ## Code insight
 
-Total: **203,580** lines of code across **1450** files in the top 5 languages.
+Total: **203,595** lines of code across **1450** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 121,022 | 6,618 | 20,583 | 775 |
+| Python | 121,033 | 6,618 | 20,584 | 775 |
 | JavaScript | 37,383 | 833 | 1,177 | 156 |
-| ReStructuredText | 34,511 | 0 | 12,713 | 472 |
-| Tex | 5,961 | 2,811 | 329 | 45 |
+| ReStructuredText | 34,514 | 0 | 12,713 | 472 |
+| Tex | 5,962 | 2,813 | 330 | 45 |
 | Json | 1,707 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v9.2.0` (2026-10-21)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 8,107 · **Forks**: 2,660 · **Open issues**: 7,588 · **Contributors**: 791
+- **Stars**: 8,110 · **Forks**: 2,663 · **Open issues**: 7,588 · **Contributors**: 792
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 5448 · **Open PRs**: 308 · **Closed issues**: 6538 · **Open issues**: 1050 · **Commits**: 22466
+- **Releases**: 81 · **Merged PRs**: 5450 · **Open PRs**: 310 · **Closed issues**: 6539 · **Open issues**: 1049 · **Commits**: 22468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 5 | 62 | 3 | 16 | 5 |
-| last60d | 2026-10-03 | 2 | 18 | 100 | 7 | 29 | 62 |
-| 90d | 2026-09-03 | 2 | 21 | 122 | 8 | 37 | 63 |
-| last180d | 2026-06-05 | 2 | 46 | 172 | 29 | 60 | 74 |
-| 360d | 2025-12-07 | 5 | 80 | 220 | 74 | 123 | 118 |
-| last720d | 2024-12-12 | 20 | 538 | 259 | 249 | 234 | 868 |
+| 30d | 2026-11-04 | 0 | 7 | 54 | 3 | 16 | 8 |
+| last60d | 2026-10-05 | 2 | 20 | 102 | 7 | 29 | 65 |
+| 90d | 2026-09-05 | 2 | 23 | 124 | 8 | 37 | 66 |
+| last180d | 2026-06-07 | 2 | 45 | 174 | 28 | 60 | 77 |
+| 360d | 2025-12-09 | 5 | 82 | 222 | 74 | 121 | 121 |
+| last720d | 2024-12-14 | 20 | 540 | 261 | 249 | 234 | 868 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sphinx lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:41:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:41:32Z._
