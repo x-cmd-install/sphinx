@@ -2,30 +2,30 @@ about:
   description: "The Sphinx documentation generator"
   license: NOASSERTION
   homepage: https://www.sphinx-doc.org/
-  head: 793bb7e
+  head: 83b12d7
   archived: false
   latestVersion: "v9.2.0"
   latestRelease: "v9.2.0"
   latestPrerelease: "v9.1.0rc2"
-  collectedAt: 2026-12-02T21:40:59Z
+  collectedAt: 2026-12-04T01:39:07Z
 timeline:
   created: 2015-01-02
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-03
   lastVersion: 2026-10-21
   lastRelease: 2026-10-21
   lastPrerelease: 2025-12-27
 popularity:
-  star: 8107
+  star: 8110
   watcher: 178
-  fork: 2660
+  fork: 2663
   release: 81
-  contributor: 791
-  pullRequest: 7006
+  contributor: 792
+  pullRequest: 7010
   issue: 7588
 language:
-  Python: 4907261
+  Python: 4907622
   JavaScript: 1273178
-  TeX: 371809
+  TeX: 371975
   Jinja: 144272
   HTML: 33574
   Common Lisp: 13841
@@ -37,71 +37,71 @@ language:
   Assembly: 81
   NASL: 77
   Pascal: 45
-totalBytes: 6752331
+totalBytes: 6752858
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 5
-    openPR: 62
+    mergedPR: 7
+    openPR: 54
     closedIssue: 3
     openIssue: 16
-    commit: 5
+    commit: 8
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 2
-    mergedPR: 18
-    openPR: 100
+    mergedPR: 20
+    openPR: 102
     closedIssue: 7
     openIssue: 29
-    commit: 62
+    commit: 65
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 2
-    mergedPR: 21
-    openPR: 122
+    mergedPR: 23
+    openPR: 124
     closedIssue: 8
     openIssue: 37
-    commit: 63
+    commit: 66
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 2
-    mergedPR: 46
-    openPR: 172
-    closedIssue: 29
+    mergedPR: 45
+    openPR: 174
+    closedIssue: 28
     openIssue: 60
-    commit: 74
+    commit: 77
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 5
-    mergedPR: 80
-    openPR: 220
+    mergedPR: 82
+    openPR: 222
     closedIssue: 74
-    openIssue: 123
-    commit: 118
+    openIssue: 121
+    commit: 121
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 20
-    mergedPR: 538
-    openPR: 259
+    mergedPR: 540
+    openPR: 261
     closedIssue: 249
     openIssue: 234
     commit: 868
 total:
   release: 81
-  mergedPR: 5448
-  openPR: 308
-  closedIssue: 6538
-  openIssue: 1050
-  commit: 22466
+  mergedPR: 5450
+  openPR: 310
+  closedIssue: 6539
+  openIssue: 1049
+  commit: 22468
 ---
 path: /home/runner/.x-repo/github.com/sphinx-doc/sphinx
-collectedAt: 2026-12-02T21:41:21Z
+collectedAt: 2026-12-04T01:40:28Z
 loc:
   Python:
-    code: 121022
+    code: 121033
     comments: 6618
-    blanks: 20583
+    blanks: 20584
     files: 775
   JavaScript:
     code: 37383
@@ -109,14 +109,14 @@ loc:
     blanks: 1177
     files: 156
   ReStructuredText:
-    code: 34511
+    code: 34514
     comments: 0
     blanks: 12713
     files: 472
   Tex:
-    code: 5961
-    comments: 2811
-    blanks: 329
+    code: 5962
+    comments: 2813
+    blanks: 330
     files: 45
   Json:
     code: 1707
@@ -190,13 +190,13 @@ loc:
     files: 1
   Text:
     code: 0
-    comments: 4244
-    blanks: 1063
+    comments: 4252
+    blanks: 1069
     files: 94
 total:
-  code: 203585
-  comments: 14653
-  blanks: 36192
+  code: 203600
+  comments: 14663
+  blanks: 36200
   files: 1665
 ---
 date: "2026-11-30"
