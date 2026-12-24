@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,131 · **Forks**: 2,722 · **Open issues**: 7,599 · **Contributors**: 792
+- **Stars**: 8,133 · **Forks**: 2,727 · **Open issues**: 7,599 · **Contributors**: 792
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 5451 · **Open PRs**: 365 · **Closed issues**: 6540 · **Open issues**: 1059 · **Commits**: 22469
+- **Releases**: 81 · **Merged PRs**: 5451 · **Open PRs**: 389 · **Closed issues**: 6541 · **Open issues**: 1058 · **Commits**: 22469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 7 | 87 | 2 | 14 | 9 |
-| last60d | 2026-10-24 | 0 | 9 | 139 | 4 | 32 | 10 |
-| 90d | 2026-09-24 | 2 | 23 | 162 | 8 | 40 | 66 |
-| last180d | 2026-06-26 | 2 | 40 | 230 | 26 | 69 | 73 |
-| 360d | 2025-12-28 | 3 | 64 | 274 | 63 | 123 | 85 |
-| last720d | 2025-01-02 | 20 | 532 | 316 | 247 | 238 | 840 |
+| 30d | 2026-11-24 | 0 | 6 | 109 | 1 | 14 | 9 |
+| last60d | 2026-10-25 | 0 | 9 | 161 | 5 | 30 | 10 |
+| 90d | 2026-09-25 | 2 | 23 | 186 | 9 | 39 | 66 |
+| last180d | 2026-06-27 | 2 | 40 | 254 | 27 | 68 | 73 |
+| 360d | 2025-12-29 | 3 | 62 | 298 | 63 | 121 | 85 |
+| last720d | 2025-01-03 | 20 | 531 | 340 | 248 | 237 | 815 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sphinx lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:52:41Z._
