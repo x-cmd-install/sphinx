@@ -7,7 +7,7 @@ about:
   latestVersion: "v9.2.0"
   latestRelease: "v9.2.0"
   latestPrerelease: "v9.1.0rc2"
-  collectedAt: 2026-12-25T05:43:26Z
+  collectedAt: 2026-12-26T05:38:34Z
 timeline:
   created: 2015-01-02
   lastCommit: 2026-12-04
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 8133
   watcher: 180
-  fork: 2729
+  fork: 2734
   release: 81
   contributor: 792
-  pullRequest: 7109
-  issue: 7600
+  pullRequest: 7112
+  issue: 7601
 language:
   Python: 4907622
   JavaScript: 1273178
@@ -40,63 +40,63 @@ language:
 totalBytes: 6752858
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
     mergedPR: 6
-    openPR: 106
+    openPR: 108
     closedIssue: 1
-    openIssue: 14
+    openIssue: 15
     commit: 9
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
     mergedPR: 9
     openPR: 160
     closedIssue: 5
-    openIssue: 30
+    openIssue: 29
     commit: 10
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 2
     mergedPR: 23
-    openPR: 188
+    openPR: 191
     closedIssue: 9
-    openIssue: 40
+    openIssue: 41
     commit: 66
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 2
-    mergedPR: 40
-    openPR: 257
-    closedIssue: 27
-    openIssue: 69
+    mergedPR: 39
+    openPR: 260
+    closedIssue: 26
+    openIssue: 70
     commit: 73
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 3
     mergedPR: 61
-    openPR: 301
-    closedIssue: 62
-    openIssue: 122
+    openPR: 304
+    closedIssue: 61
+    openIssue: 123
     commit: 85
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 20
-    mergedPR: 530
-    openPR: 343
-    closedIssue: 247
-    openIssue: 238
-    commit: 802
+    mergedPR: 527
+    openPR: 346
+    closedIssue: 246
+    openIssue: 239
+    commit: 796
 total:
   release: 81
   mergedPR: 5451
-  openPR: 392
+  openPR: 395
   closedIssue: 6541
-  openIssue: 1059
+  openIssue: 1060
   commit: 22469
 ---
 path: /home/runner/.x-repo/github.com/sphinx-doc/sphinx
-collectedAt: 2026-12-25T05:43:43Z
+collectedAt: 2026-12-26T05:38:59Z
 loc:
   Python:
     code: 121033
